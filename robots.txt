@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lamhify.github.io/aureon-os/sitemap.xml
