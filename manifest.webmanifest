@@ -1,0 +1,17 @@
+{
+  "name": "Aureon OS",
+  "short_name": "Aureon OS",
+  "description": "Modern HTML5 web desktop operating system with draggable windows, dock, smooth animations, Files, Notes, Calculator, Paint, Photos, Terminal, Calendar, Clock, Music, Settings & Task Monitor.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#14213d",
+  "theme_color": "#14213d",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
